@@ -1,2 +1,1 @@
-# Number Analyzer
-Various Python programs for a college course
+The Python files in this repository were built for a math course when I was in college. I have since published them.
